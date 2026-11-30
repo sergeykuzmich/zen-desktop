@@ -16,4 +16,7 @@ if [ ! -x "$binary" ]; then
   exit 1
 fi
 
+# Crash dumps ignore --user-data-dir and would land in the real profile location.
+export BREAKPAD_DUMP_LOCATION="$ENGINE_DIR/dev-profile/Crashpad"
+
 exec "$binary" --user-data-dir="$ENGINE_DIR/dev-profile" --use-mock-keychain "$@"
