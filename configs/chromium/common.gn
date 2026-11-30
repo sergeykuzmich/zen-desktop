@@ -1,0 +1,11 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+target_cpu = "arm64"
+is_chrome_branded = false
+use_remoteexec = false
+
+# H.264/AAC playback. Without these most video sites do not work.
+proprietary_codecs = true
+ffmpeg_branding = "Chrome"
